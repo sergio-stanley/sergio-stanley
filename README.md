@@ -28,6 +28,14 @@ Busco minha primeira oportunidade profissional como desenvolvedor de software, c
 
 ## 📂 Projetos em destaque
 
+### FitManager (em desenvolvimento)
+
+Sistema de gestão de academias. API de alunos implementada em Java e Spring Boot, com PostgreSQL, Flyway, OpenAPI e testes automatizados. Frontend em desenvolvimento.
+
+[Código-fonte](https://github.com/sergio-stanley/fitmanager)
+
+---
+
 ### 🌱 Viva Bem
 
 Aplicação interativa de hábitos saudáveis, desenvolvida em Python e Pygame, com suporte para desktop e dispositivos móveis.
